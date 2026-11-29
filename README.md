@@ -1,6 +1,6 @@
 # Предсказание стоимости автомобилей с использованием линейной регрессии
 
-## Демо streamlit: 
+## Демо streamlit: https://uomhctdozcgqwyxhprcril.streamlit.app/
 
 ## Этапы
 
